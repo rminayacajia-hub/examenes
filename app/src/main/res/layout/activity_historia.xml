@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".historia">
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Historia del Ecuador"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@+id/textView4">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/ly_preguntas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textView5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="P1.- ¿Qué imperio incorporó el territorio del actual Ecuador en el siglo XV antes de la llegada de los españoles?"
+                        android:textSize="16sp" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p1_correcta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Imperio inca" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p1_incorrecta_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Imperio azteca" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p1_incorrecta_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Imperio maya" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p1_incorrecta_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Imperio vikingo" />
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/textView6"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="P2.- ¿Quién fue el primer presidente de la República del Ecuador tras su separación de la Gran Colombia en 1830?"
+                        android:textSize="16sp" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p2_incorrecta_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="José Joaquín de Olmedo" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p2_correcta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Juan José Flores" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p2_incorrecta_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Gabriel García Moreno" />
+
+
+                    <CheckBox
+                        android:id="@+id/ck_p2_incorrecta_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Vicente Rocafuerte" />
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/textView7"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="P3.- ¿Qué presidente ecuatoriano del siglo XIX fue conocido por su régimen conservador y por impulsar la modernización del país, siendo asesinado en 1875?"
+                        android:textSize="16sp" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p3_correcta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Gabriel García Moreno" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p3_incorrecta_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Juan José Flores" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p3_incorrecta_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Juan Montalvo" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p3_incorrecta_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Vicente Rocafuerte" />
+
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <TextView
+                        android:id="@+id/textView8"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="P4.- ¿Qué líder político encabezó la Revolución Liberal de 1895 en Ecuador, que terminó con la hegemonía conservadora?"
+                        android:textSize="16sp" />
+
+
+                    <CheckBox
+                        android:id="@+id/ck_p4_incorrecta_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="José María Plácido Caamaño" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p4_incorrecta_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Luis Cordero" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p4_incorrecta_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Gabriel García Moreno" />
+
+                    <CheckBox
+                        android:id="@+id/ck_p4_correcta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Eloy Alfaro" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/bt_enviar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Enviar" />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp" />
+
+                <TextView
+                    android:id="@+id/lbl_resultados"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="24sp" />
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="83dp" />
+
+                <Button
+                    android:id="@+id/bt_menu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Menu"
+                    android:visibility="invisible" />
+
+            </LinearLayout>
+        </ScrollView>
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
